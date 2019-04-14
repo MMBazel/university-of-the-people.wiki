@@ -1,6 +1,6 @@
 ![](https://github.com/MMBazel/springboard-program/blob/master/0.jpg)
 
-# Springboard Data Science Career Track
+# University of the People: Computer Science, BS
 
 Hi!
 

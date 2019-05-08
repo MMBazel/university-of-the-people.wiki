@@ -6,7 +6,17 @@
 
 * Week 3: Unit 3 - Conditionals and Recursion
 
+
 * Week 4: Unit 4 - Functions and Return Values
+
+> * https://stackoverflow.com/questions/4738908/finding-out-whether-a-is-a-power-of-b
+> * https://stackabuse.com/understanding-recursive-functions-with-python/
+> * https://www.geeksforgeeks.org/find-whether-a-given-number-is-a-power-of-4-or-not/
+> * 
+> *  
+
+
+
 
 * Week 5: Unit 5 - Iteration and Strings
 

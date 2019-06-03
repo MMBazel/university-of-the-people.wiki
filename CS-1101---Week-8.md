@@ -61,12 +61,13 @@ return True
 method puts data into the file.
 
 >>> line1 = "This here's the wattle,\n"
+
 >>> fout.write(line1)
 
 * When you are done writing, you should close the file.
 >>> fout.close()\\
 
-14.3 Format Operator
+## 14.3 Format Operator
 
 * Can use the format operator % -
 
@@ -80,4 +81,44 @@ tuple. Each format sequence is matched with an element of the tuple, in order
 >>> camels = 42
 >>> '%d' % camels
 '42'
+
+
+## 14.4 Filenames and paths
+
+* files are organized into directories
+* os module provides functions for working with files & directories 
+* examples:
+
+>>> import os
+
+>>> cwd = os.getcwd()
+
+os.getcd - returns the name of the current directory
+
+* path: string like '/home/dinsdale' that identifies a file or directory
+
+* relative path: A simple filename, like memo.txt is also considered a path, but it is a relative path because
+it relates to the current directory. If the current directory is /home/dinsdale, the filename
+memo.txt would refer to /home/dinsdale/memo.txt.
+
+* absolute path: A path that begins with / does not depend on the current directory; it is called an absolute
+path. To find the absolute path to a file, you can use os.path.abspath:
+>>> os.path.abspath('memo.txt')
+'/home/dinsdale/memo.txt
+
+* os.path: provides other functions for working with filenames and paths
+
+>>> os.path.exists('memo.txt')
+True
+
+* os.path.isdir: 
+
+If it exists, os.path.isdir checks whether it’s a directory:
+>>> os.path.isdir('memo.txt')
+False
+>>> os.path.isdir('/home/dinsdale')
+True
+
+* os.path.isfile: 
+
 

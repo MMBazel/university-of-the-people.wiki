@@ -1,6 +1,6 @@
 ## Chapter 9 - Case Study: Word Play
 
-9.1 Reading Word Lists
+### 9.1 Reading Word Lists
 * Open a plain text file
 
 fin = open('words.txt')
@@ -30,14 +30,14 @@ word = line.strip()
 print(word)
 
 
-9.3 Search
+### 9.3 Search
 def has_no_e(word):
 for letter in word:
 if letter == 'e':
 return False
 return True
 
-9.4 Looping with Indices
+### 9.4 Looping with Indices
 def is_abecedarian(word):
 i = 0
 while i < len(word)-1:
@@ -49,13 +49,13 @@ return True
 
 ## Chapter 14 - Files
 
-14.1 Persistence
+### 14.1 Persistence
 * some programs are transient & others are persistent (i.e. run for a period of time)
 * ex's of persistent programs - operating systems (run on whatever device) & web servers (run all the time waiting for requests to come in)
 * simplest way for programs to maintain their data is by reading & writing text files
 * can also store state of the program i na pickle file
 
-14.2 Reading & Writing
+### 14.2 Reading & Writing
 * To write a file: fout = open('output.txt', 'w')
 * open returns a file object that provides methods for working with the file. The write
 method puts data into the file.
@@ -67,7 +67,7 @@ method puts data into the file.
 * When you are done writing, you should close the file.
 >>> fout.close()\\
 
-## 14.3 Format Operator
+### 14.3 Format Operator
 
 * Can use the format operator % -
 
@@ -83,7 +83,7 @@ tuple. Each format sequence is matched with an element of the tuple, in order
 '42'
 
 
-## 14.4 Filenames and paths
+###  14.4 Filenames and paths
 
 * files are organized into directories
 * os module provides functions for working with files & directories 
